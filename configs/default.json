@@ -1,0 +1,32 @@
+{
+    "model_path": "hand_landmarker.task",
+    "mouse_hand": "right",
+    "keyboard_hand": "left",
+    "smoothing": 5,
+    "control_margin": 0.0,
+    "pinch_press": 0.07,
+    "pinch_release": 0.14,
+    "keyboard_cooldown": 0.08,
+    "hover_delay": 0.12,
+    "keyboard_height_ratio": 0.4,
+    "overlay": {
+        "fullscreen": false,
+        "x": 10,
+        "y": 10,
+        "width": 600,
+        "height": 500,
+        "opacity": 0.95
+    },
+    "keyboard_bindings": {
+        "index": "type",
+        "middle": "space",
+        "ring": "backspace",
+        "pinky": "none"
+    },
+    "mouse_bindings": {
+        "index": "left_click",
+        "middle": "right_click",
+        "ring": "hold_left",
+        "pinky": "hold_right"
+    }
+}
