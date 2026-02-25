@@ -1,0 +1,5 @@
+opencv-python
+mediapipe
+pynput
+PySide6
+screeninfo
